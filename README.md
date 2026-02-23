@@ -1,6 +1,6 @@
 # GitOps Bootstrap
 
-> A hands-on DevOps portfolio project demonstrating GitOps setup with ArgoCD and Flux. Built for learning and GSoC preparation.
+> A hands-on DevOps portfolio project demonstrating GitOps setup with ArgoCD and Flux.
 
 Scripts and manifests to bootstrap a GitOps setup - ArgoCD or Flux installation and configuration.
 
